@@ -1,16 +1,16 @@
 {
   "productName": "Sable",
   "defaultHomeserver": 0,
-  "homeserverList": ["matrix.org", "mozilla.org", "unredacted.org", "sable.moe", "kendama.moe"],
-  "allowCustomHomeservers": true,
+  "homeserverList": ["mykeyvans.com"],
+  "allowCustomHomeservers": false,
   "elementCallUrl": null,
 
   "disableAccountSwitcher": false,
-  "hideUsernamePasswordFields": false,
+  "hideUsernamePasswordFields": true,
 
   "pushNotificationDetails": {
-    "pushNotifyUrl": "https://sygnal.sable.moe/_matrix/push/v1/notify",
-    "vapidPublicKey": "BCnS4SbHjeOaqVFW4wjt5xDt_pYIL62qMzKePfYF9fl9PQU14RieIaObh7nLR_9dQf4sykZa-CTrcjkgMIE1mcg",
+    "pushNotifyUrl": "https://homepush.mykeyvans.com/_matrix/push/v1/notify",
+    "vapidPublicKey": "BNsnoVf1GBho4XDEp2eYwmY5tXyF7RRF9zLdtdnL3lHP9OseMlbL1uosj5flvgisNoHGebWSgLhLIvrV8BjoSyE",
     "webPushAppID": "moe.sable.app.sygnal",
     "nativePushAppID": "moe.sable.client.android",
     "unifiedPushAppID": "moe.sable.up"
